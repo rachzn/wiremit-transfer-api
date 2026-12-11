@@ -1,7 +1,17 @@
 
 # Wiremit Transfer API
 
-a money transfer API built with Python, FastAPI and SQLite.
+a money transfer API built with Python, FastAPI
+ and SQLite.
+
+I chose to focus mostly on the backend and data management. my goal is to build
+a functional transfer service with clear API endpoints and a reliable database. I am really interested in backend 
+and I believe a position in this specific area woukd be very benefical for me considering that even this assignment helped me strengthen my understanding of
+how applications handle data and people's requests
+I used python and fastAPI to develop the API, SQLite for the data storage and Pytest to test the fee calculation and functionalities.
+
+Also, I included docker config and github actions workflow.
+
 
 #what its doing
 
