@@ -12,7 +12,30 @@ I used python and fastAPI to develop the API, SQLite for the data storage and Py
 
 Also, I included docker config and github actions workflow.
 
+#decisions and assumptions to note
+i used sqlite because it is lightweight and I already have experience using it.
+each recipient is linked to a customer, ensuring that customers can only send transfers to their own registered recipients.
+transfer amounts are restricted to a minimum of $10 and max of $1000
+transfer fee is calculated as 3% of amount, min is $2
+new transfers are saved with "Pending" status
+only pending transfers can be cancelled
+sample customers, recipients are included in the db schema for tests and demos only
+the SQLite db is stored locally and can be placed in Docker volume for persistence.
 
+tests were written using Pytest
+The tests cover:
+fee calculations
+amounts outside permitted range
+successful tranfer creation
+requests for transfer that doesnt exist
+
+In the future:
+add authentication
+introduce more comprehensive error handling
+consider PostgreSQL for a larger production application.
+add a frontend interface for customers to interact with the API
+
+I included Docker but was not able to verify it locally
 #what its doing
 
 - Creating customer transfers.
@@ -23,6 +46,7 @@ Also, I included docker config and github actions workflow.
 - Viewing customer transfer history.
 - Filtering transfers by status.
 - Check API and database health.
+
 
 # Tech Stack
 
